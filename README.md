@@ -7,7 +7,7 @@ pannelli che servono in gara.
 
 ![La Home: il saluto sulla foto del team, l'ultima sessione, i setup e la classifica](images/01-home.png)
 
-> **Versione attuale: 1.5.0-beta1** (versione di prova). La trovi in
+> **Versione attuale: 1.5.0-beta2.1** (versione di prova). La trovi in
 > [Releases](../../releases), con le note di ogni versione.
 
 ---
